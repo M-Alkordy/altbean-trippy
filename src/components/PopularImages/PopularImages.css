@@ -1,0 +1,20 @@
+section {
+    .images {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 49%;
+
+        img {
+            width: 49%;
+            height: 350px;
+            border-radius: 6px;
+            box-shadow: -1px 1px 62px -18px rgba(0, 0, 0, .19);
+            object-fit: cover;
+
+            &:last-child{
+                transform: translateY(-16px);
+            }
+        }
+    }
+}
